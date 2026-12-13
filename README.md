@@ -2,7 +2,24 @@
 
 A warm, eye-friendly [Ghostty](https://ghostty.org) terminal theme inspired by [Claude](https://claude.ai)'s UI color palette.
 
-## Preview
+## Claude Dark
+
+[Claude Dark](Claude%20Dark) pairs a warm charcoal background with cream text and the original terracotta cursor.
+
+![Claude Dark terminal mockup with normal and bright ANSI colors](claude-dark.png)
+
+**Rex on macOS** — Open Settings → Themes → Import Theme and choose the file named `Claude Dark`.
+
+**Ghostty** — From the repository root, install the theme with
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp "Claude Dark" ~/.config/ghostty/themes/
+```
+
+Set `theme = Claude Dark` in your Ghostty config and reload it with **Cmd+Shift+,** on macOS.
+
+## Claude Light Preview
 
 | Element | Color | Hex |
 |---------|-------|-----|
