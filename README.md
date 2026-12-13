@@ -10,6 +10,14 @@ A warm, eye-friendly [Ghostty](https://ghostty.org) terminal theme inspired by [
 
 **Rex on macOS** — Open Settings → Themes → Import Theme and choose the file named `Claude Dark`.
 
+If the Open button stays disabled, you can import the same file from the repository root using the Rex CLI. This selects Claude Dark for dark mode. The command was tested with Rex 1.0.0 on macOS with one connected Mac app and Remote Control already enabled.
+
+```bash
+"/Applications/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS/rex" -C "YOUR_CLIENT_ID" do client.theme.import path="$PWD/Claude Dark"
+```
+
+Replace `YOUR_CLIENT_ID` with the Mac app's client ID from `rex client ls`. If `rex` is not on your PATH, use the full executable path shown above. In Settings → Themes, check that Claude Dark is selected under Dark Mode.
+
 **Ghostty** — From the repository root, install the theme with
 
 ```bash
